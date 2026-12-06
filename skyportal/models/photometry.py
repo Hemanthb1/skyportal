@@ -512,6 +512,7 @@ class Photometry(conesearch_alchemy.Point, Base):
             "mag": serialize_photometry.get("mag"),
             "magerr": serialize_photometry.get("magerr"),
             "filter": serialize_photometry.get("filter"),
+            "magsys": "ab",
             "limiting_mag": serialize_photometry.get("limiting_mag"),
             "instrument_id": serialize_photometry.get("instrument_id"),
             "instrument_name": serialize_photometry.get("instrument_name"),

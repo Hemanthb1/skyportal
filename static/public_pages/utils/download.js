@@ -37,6 +37,7 @@ function downloadPhotometryToCsv(data, filename) {
     "mag",
     "magerr",
     "filter",
+    "magsys",
     "limiting_mag",
     "instrument_id",
     "instrument_name",
